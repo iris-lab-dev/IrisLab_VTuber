@@ -1,12 +1,12 @@
 {
-  "name": "my-v0-project",
-  "version": "0.1.0",
+  "name": "irislab_vtuber",
+  "version": "6.2.1",
   "private": true,
   "scripts": {
-    "build": "next build",
-    "dev": "next dev",
+    "build": "next build && node scripts/copy-out-to-docs.mjs",
+    "dev": "next dev -p 3002",
     "lint": "eslint .",
-    "start": "next start"
+    "start": "next start -p 3002"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
